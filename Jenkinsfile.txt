@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/chiranthr14/replacement-test.git'
+                git branch: 'main', url: 'https://github.com/Chiranthr14/replacement-test.git'
             }
         }
         stage('Build') {
